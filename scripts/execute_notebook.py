@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from src.provenance import save_environment
+from src.notebook_checks import execution_fingerprint, validate_execution
 
 
 def main():
@@ -32,6 +33,10 @@ def main():
         allow_errors=False,
     )
     client.execute(env=environment)
+    notebook.metadata["project_execution"] = {
+        "source_sha256": execution_fingerprint(notebook, ROOT)
+    }
+    validate_execution(notebook, ROOT)
     nbformat.validate(notebook)
     nbformat.write(notebook, notebook_path)
     exporter = HTMLExporter(template_name="lab")
