@@ -47,6 +47,19 @@ def require_unique(frame: pd.DataFrame, keys: list[str], source: str) -> None:
         raise ValueError(f"Duplicate merge keys in {source}: {frame.loc[duplicated, keys]}")
 
 
+def summarize_who_coverage(audit: pd.DataFrame) -> pd.DataFrame:
+    """Use available WHO countries, not directory territories, as denominator."""
+    eligible = audit.loc[audit["life_expectancy"].notna()].copy()
+    summary = eligible.groupby("who_region", observed=True).agg(
+        who_countries=("iso3", "size"),
+        included_countries=("included", "sum"),
+        median_available_life_expectancy=("life_expectancy", "median"),
+    ).reset_index()
+    summary["missing_gdp_countries"] = summary["who_countries"] - summary["included_countries"]
+    summary["included_percent"] = 100 * summary["included_countries"] / summary["who_countries"]
+    return summary
+
+
 def prepare_data(root: Path, write: bool = True):
     """Return complete country pairs, the full inclusion audit, and audit counts.
 
@@ -164,5 +177,6 @@ def prepare_data(root: Path, write: bool = True):
         output.mkdir(parents=True, exist_ok=True)
         countries.to_csv(output / "countries_2019.csv", index=False)
         audit.to_csv(output / "country_coverage_audit.csv", index=False)
+        summarize_who_coverage(audit).to_csv(output / "who_coverage_by_region.csv", index=False)
         (output / "data_quality.json").write_text(json.dumps(quality, indent=2) + "\n")
     return countries, audit, quality

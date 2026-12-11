@@ -18,3 +18,13 @@ The main table is `data/processed/countries_2019.csv`, with one row per included
 The audit table additionally records source-record flags, complete-case inclusion and a mutually exclusive `coverage_status`: `included`, `missing_gdp`, `missing_who`, or `missing_both`.
 
 Current World Bank income classifications are deliberately not used to classify 2019 countries. No missing economic or health outcome is imputed. Regional aggregates and separately reported male/female observations are excluded before the join.
+
+## Regional source coverage
+
+`data/processed/who_coverage_by_region.csv` uses only the 185 available WHO
+country estimates as its denominator. `who_countries` counts these estimates;
+`included_countries` counts countries with matching GDP; `missing_gdp_countries`
+is their difference; and `included_percent` is 100 times included divided by
+available WHO countries. The regional median is descriptive of all available
+WHO outcomes, including countries with missing GDP. Directory territories with
+no WHO outcome do not enter these denominators.
