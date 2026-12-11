@@ -10,6 +10,11 @@ import numpy as np
 import pandas as pd
 
 YEAR = 2019
+SNAPSHOT_FILES = {
+    "worldbank_gdp_2019.json",
+    "worldbank_countries.json",
+    "who_life_expectancy_2019.json",
+}
 
 
 def read_json(path: Path):
@@ -20,9 +25,15 @@ def verify_snapshots(root: Path) -> dict:
     """Detect modified or incomplete source snapshots before computing results."""
     raw = root / "data" / "raw"
     manifest = read_json(raw / "manifest.json")
+    names = [item["file"] for item in manifest["files"]]
+    if len(names) != len(SNAPSHOT_FILES) or set(names) != SNAPSHOT_FILES:
+        raise ValueError("Manifest must list each required source snapshot exactly once")
     for item in manifest["files"]:
         path = raw / item["file"]
-        digest = hashlib.sha256(path.read_bytes()).hexdigest()
+        content = path.read_bytes()
+        if len(content) != item["bytes"]:
+            raise ValueError(f"Snapshot byte count mismatch: {path.name}")
+        digest = hashlib.sha256(content).hexdigest()
         if digest != item["sha256"]:
             raise ValueError(f"Snapshot checksum mismatch: {path.name}")
     return manifest
