@@ -1,6 +1,6 @@
 # Economic Prosperity and Longevity in 2019
 
-The local analysis and English notebook have been executed successfully. Before submission, verify student review, the required Git history and access to the project on GitHub using `docs/review_checklist.md`.
+The local analysis and English notebook have been executed successfully. The first ten substantive project components are recorded in local Git history. Before submission, complete student review and verify access to the project on GitHub using `docs/review_checklist.md`.
 
 This course project examines the association between GDP per capita, adjusted for purchasing power, and life expectancy at birth. It combines World Bank economic data with independently produced World Health Organization health estimates for the same year.
 
@@ -57,7 +57,7 @@ Countries receive equal weight. WHO estimates and GDP estimates have measurement
 
 ## Git and submission
 
-See `docs/commit_plan.md` for ten substantive components to record in Git and `docs/review_checklist.md` for the remaining review and submission actions. No GitHub publication is performed by the analysis scripts. The deadline in the supplied course guidelines is before 16:00 on 15 December 2026.
+See `docs/commit_plan.md` for the ten substantive components recorded in Git and `docs/review_checklist.md` for the remaining review and submission actions. The Git author reuses the identity from the previous mathematics project, as requested by the student. No GitHub publication is performed by the analysis scripts. The downloadable archive includes `project_history.bundle`, a portable copy of the local commits; extracting a ZIP alone does not create Git history. To restore the repository in a new directory, run `git clone project_history.bundle restored-project`. The deadline in the supplied course guidelines is before 16:00 on 15 December 2026.
 
 ## Development assistance
 

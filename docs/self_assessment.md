@@ -22,4 +22,4 @@ This document maps the supplied course rubric to concrete project evidence. It d
 
 ## Remaining student and submission actions
 
-Read and understand the analysis; confirm the selected topic and attribution; supply Git identity; record the required meaningful history; publish to an accessible GitHub repository; complete any course-specific form; and submit the link before the deadline. The analysis does not claim that these actions have happened.
+Read and understand the analysis; confirm the selected topic and attribution; publish to an accessible GitHub repository; complete any course-specific form; and submit the link before the deadline. The local Git author and initial substantive commit history are now configured; the remaining actions above have not been completed.

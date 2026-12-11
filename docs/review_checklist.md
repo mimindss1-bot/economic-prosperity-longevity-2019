@@ -11,8 +11,8 @@
 
 ## Repository and submission
 
-- [ ] Supply the desired Git author name and email; a GitHub noreply address can be used.
-- [ ] Record at least 10 meaningful, substantive commits. Do not invent dates or create empty commits to reach the requirement.
+- [x] Reuse the Git author from the previous mathematics project, as requested: `mimindss1-bot` with its existing GitHub noreply email.
+- [x] Record the ten substantive project components as nonempty local commits with actual commit times. The course grading team determines whether this history satisfies its requirements.
 - [ ] Create or choose the GitHub repository and upload the project.
 - [ ] Verify that the grader can access the repository and notebook.
 - [ ] Confirm whether the course platform requires a separate self-assessment form. The supplied guidelines mention self-assessment but do not include a form.

@@ -15,7 +15,7 @@ The course requires at least ten meaningful commits. The components below are re
 | 9 | Add repeatable execution and optional source refresh | Reproduction, notebook build/execution and downloader scripts |
 | 10 | Independently validate outputs and document final review | Validation script, method notes and review evidence |
 
-Author name and email must be provided before creating the history. No identity is guessed or set globally. The name and email are attached to Git commits; a GitHub noreply address may be used. This plan documents the intended components and does not itself attest that the commits have been made.
+The ten components above have been recorded in local Git history. At the student’s request, the author name and GitHub noreply email were reused from the previous mathematics project. Identity is configured only for this repository. The name and email are attached to Git commits; a GitHub noreply address may be used. These are actual nonempty commits made at the current time, with no backdated development schedule.
 
 `scripts/create_commit_history.py` records these components once an author name and email are supplied. It refuses to run on a repository with existing history or an existing staged change, sets identity only in this repository, and uses the actual current commit times. The course grading team decides whether the commits satisfy its meaning of substantive work.
 
