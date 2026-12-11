@@ -22,4 +22,4 @@ This document maps the supplied course rubric to concrete project evidence. It d
 
 ## Remaining student and submission actions
 
-Read and understand the analysis; confirm the selected topic and attribution; publish to an accessible GitHub repository; complete any course-specific form; and submit the link before the deadline. The local Git author and initial substantive commit history are now configured; the remaining actions above have not been completed.
+Read and understand the analysis; confirm the selected topic and attribution; complete any course-specific form; and submit the link before the deadline. The project and its Git history are published in the public repository https://github.com/mimindss1-bot/economic-prosperity-longevity-2019. The remaining student-review and course-submission actions above have not been completed.

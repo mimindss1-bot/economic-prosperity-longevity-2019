@@ -19,4 +19,23 @@ The ten components above have been recorded in local Git history. At the student
 
 `scripts/create_commit_history.py` records these components once an author name and email are supplied. It refuses to run on a repository with existing history or an existing staged change, sets identity only in this repository, and uses the actual current commit times. The course grading team decides whether the commits satisfy its meaning of substantive work.
 
-After the history exists, future changes should be committed when each coherent unit of work is complete. A GitHub repository URL and its access settings still need to be chosen before publication.
+After the history exists, future changes should be committed when each coherent unit of work is complete. The project is now hosted publicly at https://github.com/mimindss1-bot/economic-prosperity-longevity-2019.
+
+## Ten subsequent improvements
+
+At the student's request, the following further changes were recorded as
+separate, nonempty commits using actual commit times:
+
+1. Validate complete source manifests, byte counts and corruption detection.
+2. Reject incompatible GDP indicators and WHO subgroup dimensions.
+3. Guard statistical helpers against invalid inputs and test known examples.
+4. Record the software environment used in reproduction.
+5. Detect stale or incomplete saved notebook executions.
+6. Audit GDP availability within WHO regions with explicit denominators.
+7. Automate the numerical checks and fresh-kernel execution on GitHub.
+8. Explain method trade-offs and coverage in the executed English report.
+9. Add a reading guide for understanding and explaining the results.
+10. Package the project and portable Git history with verified checksums.
+
+These improvements supplement the earlier history. The grading team retains
+its discretion over the course's meaning of meaningful commits.

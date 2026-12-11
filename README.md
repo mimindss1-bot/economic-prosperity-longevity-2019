@@ -1,6 +1,6 @@
 # Economic Prosperity and Longevity in 2019
 
-The local analysis and English notebook have been executed successfully. The first ten substantive project components are recorded in local Git history. Before submission, complete student review and verify access to the project on GitHub using `docs/review_checklist.md`.
+The English notebook has been executed successfully and the project is published in [the GitHub repository](https://github.com/mimindss1-bot/economic-prosperity-longevity-2019). The history includes the initial substantive components and ten further improvements. Complete student review and submit the repository link using `docs/review_checklist.md`.
 
 This course project examines the association between GDP per capita, adjusted for purchasing power, and life expectancy at birth. It combines World Bank economic data with independently produced World Health Organization health estimates for the same year.
 
@@ -34,6 +34,8 @@ python -m pip install -r requirements.txt
 python scripts/run_analysis.py
 python scripts/execute_notebook.py
 python scripts/validate_project.py
+python scripts/validate_notebook.py
+python -m unittest discover -s tests -v
 ```
 
 Open `analysis.ipynb` in Jupyter and run all cells from a fresh kernel. `analysis.html` is a convenient read-only preview. The scripts use the included raw snapshots and do not require live data requests. They recreate the processed tables, statistical summaries and seven analytical figures. `requirements-tested.txt` records the versions used for the successful local execution.
@@ -61,7 +63,26 @@ Use [the reading guide](docs/reading_guide.md) for definitions, questions to wor
 
 ## Git and submission
 
-See `docs/commit_plan.md` for the ten substantive components recorded in Git and `docs/review_checklist.md` for the remaining review and submission actions. The Git author reuses the identity from the previous mathematics project, as requested by the student. No GitHub publication is performed by the analysis scripts. The downloadable archive includes `project_history.bundle`, a portable copy of the local commits; extracting a ZIP alone does not create Git history. To restore the repository in a new directory, run `git clone project_history.bundle restored-project`. The deadline in the supplied course guidelines is before 16:00 on 15 December 2026.
+See `docs/commit_plan.md` for the ten substantive components recorded in Git and `docs/review_checklist.md` for the remaining review and submission actions. The Git author reuses the identity from the previous mathematics project, as requested by the student. The public repository is [https://github.com/mimindss1-bot/economic-prosperity-longevity-2019](https://github.com/mimindss1-bot/economic-prosperity-longevity-2019). The analysis scripts do not upload changes automatically. The archive instructions below explain how to preserve the Git history when moving the project. The deadline in the supplied course guidelines is before 16:00 on 15 December 2026.
+
+## Portable project archive
+
+Run `python scripts/package_project.py` from a clean Git checkout to create
+`project_bundle.zip`. The script includes tracked project files, a portable Git
+bundle and a checksum manifest. It excludes local runtime folders, credentials
+and internal Git configuration. Verify a downloaded archive with
+`python scripts/package_project.py --verify project_bundle.zip`.
+
+For the simplest setup on another computer, clone the public repository:
+
+```bash
+git clone https://github.com/mimindss1-bot/economic-prosperity-longevity-2019.git
+cd economic-prosperity-longevity-2019
+```
+
+A ZIP extraction contains the files but does not restore `.git`. To retain the
+commit history offline, extract the archive and run
+`git clone project_history.bundle restored-project` from its extracted folder.
 
 ## Development assistance
 

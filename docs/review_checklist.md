@@ -13,8 +13,8 @@
 
 - [x] Reuse the Git author from the previous mathematics project, as requested: `mimindss1-bot` with its existing GitHub noreply email.
 - [x] Record the ten substantive project components as nonempty local commits with actual commit times. The course grading team determines whether this history satisfies its requirements.
-- [ ] Create or choose the GitHub repository and upload the project.
-- [ ] Verify that the grader can access the repository and notebook.
+- [x] Publish the project and its Git history at https://github.com/mimindss1-bot/economic-prosperity-longevity-2019.
+- [x] Verify that the repository is public and the notebook is present. The student should also open the submitted link while signed out.
 - [ ] Confirm whether the course platform requires a separate self-assessment form. The supplied guidelines mention self-assessment but do not include a form.
 - [ ] Submit the project link before 16:00 on 15 December 2026.
 
