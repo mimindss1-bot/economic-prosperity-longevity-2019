@@ -66,6 +66,8 @@ def prepare_data(root: Path, write: bool = True):
             raise ValueError("World Bank response total does not match stored rows")
     if who_payload.get("@odata.nextLink"):
         raise ValueError("WHO snapshot has another page; download all pages first")
+    if any(row["indicator"]["id"] != "NY.GDP.PCAP.PP.KD" for row in wb_payload[1]):
+        raise ValueError("Unexpected World Bank GDP indicator")
 
     directory_records = []
     for row in directory_payload[1]:
@@ -95,6 +97,12 @@ def prepare_data(root: Path, write: bool = True):
                 and int(row["TimeDim"]) == YEAR]
     if any(row["IndicatorCode"] != "WHOSIS_000001" for row in who_rows):
         raise ValueError("Unexpected WHO indicator")
+    if not who_rows:
+        raise ValueError("WHO snapshot contains no selected country estimates")
+    if any(row.get("TimeDimType") != "YEAR"
+           or row.get("Dim2") is not None or row.get("Dim3") is not None
+           for row in who_rows):
+        raise ValueError("Unexpected WHO time or subgroup dimensions")
     who = pd.DataFrame([
         {"iso3": row["SpatialDim"], "year": int(row["TimeDim"]),
          "life_expectancy": row["NumericValue"],
