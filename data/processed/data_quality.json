@@ -1,0 +1,24 @@
+{
+  "reference_year": 2019,
+  "retrieved_on": "2026-12-11",
+  "wb_api_records_including_aggregates": 266,
+  "directory_country_economy_entities": 217,
+  "who_api_records_including_sexes_and_aggregates": 588,
+  "who_both_sex_country_rows": 185,
+  "included_countries": 179,
+  "coverage_counts": {
+    "included": 179,
+    "missing_who": 20,
+    "missing_both": 12,
+    "missing_gdp": 6
+  },
+  "who_countries_without_gdp": [
+    "Cuba",
+    "Eritrea",
+    "Korea, Dem. People's Rep.",
+    "South Sudan",
+    "Venezuela, RB",
+    "Yemen, Rep."
+  ],
+  "wb_last_updated": "2026-11-11"
+}

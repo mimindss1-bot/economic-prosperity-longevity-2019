@@ -1,0 +1,180 @@
+iso3,country,year,gdp_ppp_per_capita,life_expectancy,who_lower,who_upper,who_region,wb_region,log_gdp,gdp_quartile
+AFG,Afghanistan,2019,2927.2451435353,61.8,59.2,64.5,Eastern Mediterranean,"Middle East, North Africa, Afghanistan & Pakistan",7.981817035673841,Q1 lowest GDP
+AGO,Angola,2019,9712.97944927269,64.4,62.2,66.7,Africa,Sub-Saharan Africa,9.181218357604013,Q2
+ALB,Albania,2019,16761.1230178682,78.5,77.5,79.5,Europe,Europe & Central Asia,9.726817377630674,Q3
+ARE,United Arab Emirates,2019,72822.9466438922,83.1,82.0,84.2,Eastern Mediterranean,"Middle East, North Africa, Afghanistan & Pakistan",11.195786385671695,Q4 highest GDP
+ARG,Argentina,2019,26629.5529419501,77.0,76.7,77.2,Americas,Latin America & Caribbean,10.189776890907021,Q3
+ARM,Armenia,2019,16215.3607965094,76.0,74.9,77.1,Europe,Europe & Central Asia,9.693714269280761,Q3
+ATG,Antigua and Barbuda,2019,29651.8641526705,76.5,75.1,78.0,Americas,Latin America & Caribbean,10.297280274377693,Q3
+AUS,Australia,2019,58048.6188420831,82.6,82.4,82.9,Western Pacific,East Asia & Pacific,10.969036194286282,Q4 highest GDP
+AUT,Austria,2019,64609.2836396895,81.6,81.4,81.9,Europe,Europe & Central Asia,11.076113389038175,Q4 highest GDP
+AZE,Azerbaijan,2019,20101.491875147,74.8,73.8,75.8,Europe,Europe & Central Asia,9.908549313936932,Q3
+BDI,Burundi,2019,1054.72592734898,64.7,62.5,67.0,Africa,Sub-Saharan Africa,6.961036227656991,Q1 lowest GDP
+BEL,Belgium,2019,60479.9769955469,81.6,81.3,81.9,Europe,Europe & Central Asia,11.010067630488708,Q4 highest GDP
+BEN,Benin,2019,3281.10470051465,63.8,61.6,66.2,Africa,Sub-Saharan Africa,8.095935443611552,Q1 lowest GDP
+BFA,Burkina Faso,2019,2391.53626844484,62.9,60.7,65.2,Africa,Sub-Saharan Africa,7.779691228568742,Q1 lowest GDP
+BGD,Bangladesh,2019,6838.32611608243,73.4,71.3,75.6,South-East Asia,South Asia,8.830298260796813,Q2
+BGR,Bulgaria,2019,29149.921509976,75.0,74.6,75.4,Europe,Europe & Central Asia,10.280207499149833,Q3
+BHR,Bahrain,2019,56749.9628370612,80.1,78.5,81.8,Eastern Mediterranean,"Middle East, North Africa, Afghanistan & Pakistan",10.946410280489888,Q4 highest GDP
+BHS,"Bahamas, The",2019,33202.4902105068,72.0,70.6,73.3,Americas,Latin America & Caribbean,10.41038015843231,Q3
+BIH,Bosnia and Herzegovina,2019,17029.2971980343,78.0,77.4,78.7,Europe,Europe & Central Asia,9.742690504339771,Q3
+BLR,Belarus,2019,26798.8206398076,74.2,73.6,74.8,Europe,Europe & Central Asia,10.196113159553327,Q3
+BLZ,Belize,2019,11765.9748661176,72.7,71.4,73.9,Americas,Latin America & Caribbean,9.372967159277092,Q2
+BOL,Bolivia,2019,11930.9159145918,73.3,72.1,74.4,Americas,Latin America & Caribbean,9.386888286209679,Q2
+BRA,Brazil,2019,18018.6209151518,75.6,75.1,76.0,Americas,Latin America & Caribbean,9.79916099744301,Q3
+BRB,Barbados,2019,19890.455714094,76.8,75.7,77.9,Americas,Latin America & Caribbean,9.897995283304704,Q3
+BRN,Brunei Darussalam,2019,80228.1598170527,77.0,75.9,78.1,Western Pacific,East Asia & Pacific,11.29262985213981,Q4 highest GDP
+BTN,Bhutan,2019,14555.1884045845,74.6,72.5,76.7,South-East Asia,South Asia,9.58570280041642,Q2
+BWA,Botswana,2019,18106.0105471124,67.0,65.7,68.2,Africa,Sub-Saharan Africa,9.803999236555507,Q3
+CAF,Central African Republic,2019,1145.09563657752,42.2,39.3,45.4,Africa,Sub-Saharan Africa,7.0432434378955024,Q1 lowest GDP
+CAN,Canada,2019,57583.8230739204,82.0,81.9,82.2,Americas,North America,10.960996957827296,Q4 highest GDP
+CHE,Switzerland,2019,81694.630652314,83.4,83.2,83.7,Europe,Europe & Central Asia,11.310743558398507,Q4 highest GDP
+CHL,Chile,2019,28227.9790507594,81.3,80.9,81.7,Americas,Latin America & Caribbean,10.248068929976453,Q3
+CHN,China,2019,18820.5871645645,78.5,77.5,79.4,Western Pacific,East Asia & Pacific,9.842706611619988,Q3
+CIV,Cote d'Ivoire,2019,5894.92235259103,63.6,61.4,65.8,Africa,Sub-Saharan Africa,8.681846641144439,Q1 lowest GDP
+CMR,Cameroon,2019,4882.35560028896,62.6,60.2,65.0,Africa,Sub-Saharan Africa,8.493383087359868,Q1 lowest GDP
+COD,"Congo, Dem. Rep.",2019,1394.76461472893,61.5,59.2,63.9,Africa,Sub-Saharan Africa,7.24048094505678,Q1 lowest GDP
+COG,"Congo, Rep.",2019,6939.36913397466,63.7,61.4,66.0,Africa,Sub-Saharan Africa,8.844966146483436,Q2
+COL,Colombia,2019,17336.7716030551,77.9,77.5,78.3,Americas,Latin America & Caribbean,9.760585050939088,Q3
+COM,Comoros,2019,3522.66866952646,68.5,66.6,70.5,Africa,Sub-Saharan Africa,8.16697412609742,Q1 lowest GDP
+CPV,Cabo Verde,2019,9111.62993173269,75.6,73.7,77.5,Africa,Sub-Saharan Africa,9.117306891015698,Q2
+CRI,Costa Rica,2019,23496.8294622995,80.6,80.1,81.2,Americas,Latin America & Caribbean,10.064620774532308,Q3
+CYP,Cyprus,2019,45454.17578125,82.0,80.2,83.8,Europe,Europe & Central Asia,10.724459971760387,Q4 highest GDP
+CZE,Czechia,2019,47763.6165520254,79.1,78.8,79.4,Europe,Europe & Central Asia,10.774019468650726,Q4 highest GDP
+DEU,Germany,2019,62949.8932511855,81.0,80.8,81.1,Europe,Europe & Central Asia,11.050094343699579,Q4 highest GDP
+DJI,Djibouti,2019,5809.30455041341,65.6,63.4,67.8,Eastern Mediterranean,"Middle East, North Africa, Afghanistan & Pakistan",8.667216143957466,Q1 lowest GDP
+DNK,Denmark,2019,66758.6323346131,81.3,80.9,81.6,Europe,Europe & Central Asia,11.108838891265941,Q4 highest GDP
+DOM,Dominican Republic,2019,21451.286441995,73.4,72.2,74.5,Americas,Latin America & Caribbean,9.973539896543576,Q3
+DZA,Algeria,2019,15199.1989965639,76.5,75.8,77.3,Africa,"Middle East, North Africa, Afghanistan & Pakistan",9.62899800785132,Q2
+ECU,Ecuador,2019,13870.4895118068,78.8,78.3,79.2,Americas,Latin America & Caribbean,9.537518805534463,Q2
+EGY,"Egypt, Arab Rep.",2019,15026.568243683,71.2,70.6,71.9,Eastern Mediterranean,"Middle East, North Africa, Afghanistan & Pakistan",9.617575129576153,Q2
+ESP,Spain,2019,46896.4171141424,83.1,83.0,83.3,Europe,Europe & Central Asia,10.755696557361443,Q4 highest GDP
+EST,Estonia,2019,42215.0343835811,78.9,78.3,79.4,Europe,Europe & Central Asia,10.650531701590563,Q4 highest GDP
+ETH,Ethiopia,2019,2437.97046047967,68.4,66.4,70.4,Africa,Sub-Saharan Africa,7.7989211936756355,Q1 lowest GDP
+FIN,Finland,2019,56922.4873163103,81.6,81.3,82.0,Europe,Europe & Central Asia,10.949445749708461,Q4 highest GDP
+FJI,Fiji,2019,13056.3310937089,68.3,67.4,69.3,Western Pacific,East Asia & Pacific,9.477028436388231,Q2
+FRA,France,2019,53448.5548849943,82.4,82.3,82.6,Europe,Europe & Central Asia,10.886474879324254,Q4 highest GDP
+FSM,"Micronesia, Fed. Sts.",2019,3965.05377269396,66.2,64.8,67.5,Western Pacific,East Asia & Pacific,8.285274695816573,Q1 lowest GDP
+GAB,Gabon,2019,19491.4067631396,65.9,63.8,68.1,Africa,Sub-Saharan Africa,9.87772896861104,Q3
+GBR,United Kingdom,2019,53374.0927628482,81.2,81.1,81.4,Europe,Europe & Central Asia,10.885080752969104,Q4 highest GDP
+GEO,Georgia,2019,18186.8816465807,74.1,73.0,75.1,Europe,Europe & Central Asia,9.808455824522444,Q3
+GHA,Ghana,2019,6508.24652305901,66.4,64.2,68.5,Africa,Sub-Saharan Africa,8.78082534762442,Q2
+GIN,Guinea,2019,3557.46233883145,61.1,58.7,63.5,Africa,Sub-Saharan Africa,8.176802743493761,Q1 lowest GDP
+GMB,"Gambia, The",2019,2750.82132179634,65.7,63.6,67.9,Africa,Sub-Saharan Africa,7.919654808541256,Q1 lowest GDP
+GNB,Guinea-Bissau,2019,2442.25868377476,59.6,57.3,62.1,Africa,Sub-Saharan Africa,7.8006785801720415,Q1 lowest GDP
+GNQ,Equatorial Guinea,2019,18446.5916579681,62.4,60.0,64.8,Africa,Sub-Saharan Africa,9.82263489841778,Q3
+GRC,Greece,2019,33502.7506488997,81.3,80.9,81.6,Europe,Europe & Central Asia,10.419382823364783,Q3
+GRD,Grenada,2019,17036.9151689715,74.8,72.8,77.0,Americas,Latin America & Caribbean,9.74313774930978,Q3
+GTM,Guatemala,2019,11466.3764932197,71.4,70.4,72.4,Americas,Latin America & Caribbean,9.347174248549319,Q2
+GUY,Guyana,2019,13402.4219472757,64.2,61.9,66.5,Americas,Latin America & Caribbean,9.503190711941082,Q2
+HND,Honduras,2019,6264.01884276715,72.2,71.0,73.5,Americas,Latin America & Caribbean,8.742577245770704,Q2
+HRV,Croatia,2019,35122.7966231008,78.3,77.8,78.7,Europe,Europe & Central Asia,10.466605675077028,Q3
+HTI,Haiti,2019,3361.75328894114,64.0,61.6,66.4,Americas,Latin America & Caribbean,8.120217929045477,Q1 lowest GDP
+HUN,Hungary,2019,37662.67681014,76.3,76.0,76.7,Europe,Europe & Central Asia,10.536424878021364,Q4 highest GDP
+IDN,Indonesia,2019,12757.7850854842,72.0,69.9,74.2,Western Pacific,East Asia & Pacific,9.453896959189267,Q2
+IND,India,2019,7702.17634811957,70.5,69.3,71.7,South-East Asia,South Asia,8.949258210518808,Q2
+IRL,Ireland,2019,96205.7961557005,82.1,81.7,82.5,Europe,Europe & Central Asia,11.474244885937532,Q4 highest GDP
+IRN,"Iran, Islamic Rep.",2019,14841.0751514998,77.3,76.4,78.1,Eastern Mediterranean,"Middle East, North Africa, Afghanistan & Pakistan",9.60515396365901,Q2
+IRQ,Iraq,2019,14910.225032382,73.0,71.8,74.1,Eastern Mediterranean,"Middle East, North Africa, Afghanistan & Pakistan",9.609802500359981,Q2
+ISL,Iceland,2019,65994.9860038103,82.3,81.6,83.0,Europe,Europe & Central Asia,11.097334048483486,Q4 highest GDP
+ISR,Israel,2019,44492.1226967084,82.7,82.3,83.1,Europe,"Middle East, North Africa, Afghanistan & Pakistan",10.70306743443329,Q4 highest GDP
+ITA,Italy,2019,49690.6298505274,83.0,82.8,83.1,Europe,Europe & Central Asia,10.813571660115295,Q4 highest GDP
+JAM,Jamaica,2019,10816.3720391154,73.9,72.2,75.5,Americas,Latin America & Caribbean,9.288816194798741,Q2
+JOR,Jordan,2019,10168.3588523537,79.1,78.5,79.8,Eastern Mediterranean,"Middle East, North Africa, Afghanistan & Pakistan",9.227036104570852,Q2
+JPN,Japan,2019,46055.3498672487,84.2,84.1,84.3,Western Pacific,East Asia & Pacific,10.737599210120193,Q4 highest GDP
+KAZ,Kazakhstan,2019,33298.2123695035,73.2,72.4,74.0,Europe,Europe & Central Asia,10.41325899193008,Q3
+KEN,Kenya,2019,5171.71264279257,67.0,65.0,69.0,Africa,Sub-Saharan Africa,8.55095917817664,Q1 lowest GDP
+KGZ,Kyrgyz Republic,2019,6087.60193826927,73.4,72.3,74.6,Europe,Europe & Central Asia,8.714009512756887,Q2
+KHM,Cambodia,2019,6448.88455952805,70.7,68.4,73.0,Western Pacific,East Asia & Pacific,8.771662458327297,Q2
+KIR,Kiribati,2019,2926.59366475855,62.3,60.8,63.8,Western Pacific,East Asia & Pacific,7.981594453945585,Q1 lowest GDP
+KOR,"Korea, Rep.",2019,49790.8679884821,83.7,83.0,84.3,Western Pacific,East Asia & Pacific,10.815586872472467,Q4 highest GDP
+KWT,Kuwait,2019,51380.6455354631,83.3,82.4,84.2,Eastern Mediterranean,"Middle East, North Africa, Afghanistan & Pakistan",10.847016834529345,Q4 highest GDP
+LAO,Lao PDR,2019,8075.27502377003,68.8,66.6,71.2,Western Pacific,East Asia & Pacific,8.996562206182086,Q2
+LBN,Lebanon,2019,15659.5661040012,78.8,77.7,79.9,Eastern Mediterranean,"Middle East, North Africa, Afghanistan & Pakistan",9.658837261881324,Q3
+LBR,Liberia,2019,1575.76665001238,62.8,60.5,65.1,Africa,Sub-Saharan Africa,7.362497194742206,Q1 lowest GDP
+LBY,Libya,2019,14337.1962987582,73.4,72.2,74.6,Eastern Mediterranean,"Middle East, North Africa, Afghanistan & Pakistan",9.570612578912193,Q2
+LCA,St. Lucia,2019,22445.2080507874,73.6,71.6,75.7,Americas,Latin America & Caribbean,10.01883242053317,Q3
+LKA,Sri Lanka,2019,14637.4442912676,77.0,76.5,77.6,South-East Asia,South Asia,9.591338202007533,Q2
+LSO,Lesotho,2019,2773.28639887236,53.2,50.8,55.7,Africa,Sub-Saharan Africa,7.927788321520417,Q1 lowest GDP
+LTU,Lithuania,2019,43078.7118585461,76.3,75.7,76.8,Europe,Europe & Central Asia,10.670784229675322,Q4 highest GDP
+LUX,Luxembourg,2019,132724.754668303,82.8,82.1,83.4,Europe,Europe & Central Asia,11.796032749029015,Q4 highest GDP
+LVA,Latvia,2019,35208.1934590859,75.7,75.2,76.3,Europe,Europe & Central Asia,10.469034103223784,Q4 highest GDP
+MAR,Morocco,2019,8768.17578125,74.2,72.7,75.6,Eastern Mediterranean,"Middle East, North Africa, Afghanistan & Pakistan",9.07888405703086,Q2
+MDA,Moldova,2019,14621.2401362286,70.5,69.2,71.8,Europe,Europe & Central Asia,9.590230554345803,Q2
+MDG,Madagascar,2019,1707.83153830039,64.3,62.0,66.6,Africa,Sub-Saharan Africa,7.442979738512492,Q1 lowest GDP
+MDV,Maldives,2019,21855.501224579,79.3,78.4,80.1,South-East Asia,South Asia,9.992207941126356,Q3
+MEX,Mexico,2019,21704.185952748,75.0,74.7,75.3,Americas,Latin America & Caribbean,9.98526042197383,Q3
+MKD,North Macedonia,2019,21766.8842062487,76.3,75.8,76.8,Europe,Europe & Central Asia,9.988145020707973,Q3
+MLI,Mali,2019,2916.17167791084,62.5,60.1,64.8,Africa,Sub-Saharan Africa,7.978026965850536,Q1 lowest GDP
+MLT,Malta,2019,53393.4231642463,82.2,81.5,82.9,Europe,"Middle East, North Africa, Afghanistan & Pakistan",10.885442855645024,Q4 highest GDP
+MMR,Myanmar,2019,6562.98898478625,69.1,66.7,71.5,South-East Asia,East Asia & Pacific,8.789201416091428,Q2
+MNE,Montenegro,2019,24585.1159529158,76.8,76.2,77.3,Europe,Europe & Central Asia,10.10989649624394,Q3
+MNG,Mongolia,2019,15790.6961126441,72.4,70.9,73.9,Western Pacific,East Asia & Pacific,9.667176191942547,Q3
+MOZ,Mozambique,2019,1528.88988354373,59.4,57.0,61.9,Africa,Sub-Saharan Africa,7.332297184724564,Q1 lowest GDP
+MRT,Mauritania,2019,6162.21044455969,70.2,68.3,72.2,Africa,Sub-Saharan Africa,8.726190830563011,Q2
+MUS,Mauritius,2019,25958.4900281465,74.0,73.2,74.8,Africa,Sub-Saharan Africa,10.164254003800723,Q3
+MWI,Malawi,2019,1687.28944917892,63.7,61.5,66.0,Africa,Sub-Saharan Africa,7.430878644105218,Q1 lowest GDP
+MYS,Malaysia,2019,31300.5086554849,74.3,73.5,75.2,Western Pacific,East Asia & Pacific,10.351389627370157,Q3
+NAM,Namibia,2019,10813.3044681944,64.0,62.6,65.4,Africa,Sub-Saharan Africa,9.288532550155185,Q2
+NER,Niger,2019,1605.19476569029,60.2,57.8,62.7,Africa,Sub-Saharan Africa,7.381000377541625,Q1 lowest GDP
+NGA,Nigeria,2019,8361.78664836,62.6,60.4,64.9,Africa,Sub-Saharan Africa,9.03142739716384,Q2
+NIC,Nicaragua,2019,6756.59334024487,77.1,75.9,78.2,Americas,Latin America & Caribbean,8.818274098263922,Q2
+NLD,Netherlands,2019,67847.8818461095,82.3,82.1,82.6,Europe,Europe & Central Asia,11.125023446590154,Q4 highest GDP
+NOR,Norway,2019,90772.9017041865,82.6,82.3,83.0,Europe,Europe & Central Asia,11.416116080666285,Q4 highest GDP
+NPL,Nepal,2019,4607.52454717112,71.1,68.9,73.3,South-East Asia,South Asia,8.43544601718494,Q1 lowest GDP
+NZL,New Zealand,2019,47392.1933135172,80.1,79.7,80.5,Western Pacific,East Asia & Pacific,10.766212796091896,Q4 highest GDP
+OMN,Oman,2019,38292.3859682752,77.1,75.8,78.4,Eastern Mediterranean,"Middle East, North Africa, Afghanistan & Pakistan",10.553006355621504,Q4 highest GDP
+PAK,Pakistan,2019,5295.95295138203,66.9,64.4,69.5,Eastern Mediterranean,"Middle East, North Africa, Afghanistan & Pakistan",8.574698213774896,Q1 lowest GDP
+PAN,Panama,2019,33163.7172814857,78.7,78.1,79.3,Americas,Latin America & Caribbean,10.409211704338047,Q3
+PER,Peru,2019,15461.4572585466,78.8,78.1,79.5,Americas,Latin America & Caribbean,9.646105577631088,Q3
+PHL,Philippines,2019,9452.2939715981,70.3,69.8,70.8,Western Pacific,East Asia & Pacific,9.154012739346442,Q2
+PNG,Papua New Guinea,2019,4302.16255230002,67.0,64.5,69.6,Western Pacific,East Asia & Pacific,8.366873094399748,Q1 lowest GDP
+POL,Poland,2019,38181.6230334689,77.7,77.5,78.0,Europe,Europe & Central Asia,10.550109606419923,Q4 highest GDP
+PRI,Puerto Rico (US),2019,41656.3291581369,78.9,78.4,79.5,Americas,Latin America & Caribbean,10.637208596629668,Q4 highest GDP
+PRT,Portugal,2019,40188.2868799223,81.6,81.2,81.9,Europe,Europe & Central Asia,10.601330861004081,Q4 highest GDP
+PRY,Paraguay,2019,15319.3889991221,73.5,72.8,74.1,Americas,Latin America & Caribbean,9.63687455993542,Q2
+PSE,West Bank and Gaza,2019,6269.89134527985,77.7,77.0,78.5,Eastern Mediterranean,"Middle East, North Africa, Afghanistan & Pakistan",8.743514304175353,Q2
+QAT,Qatar,2019,113160.973779334,81.1,79.9,82.3,Eastern Mediterranean,"Middle East, North Africa, Afghanistan & Pakistan",11.636566630710167,Q4 highest GDP
+ROU,Romania,2019,36399.4746080793,75.5,75.1,75.8,Europe,Europe & Central Asia,10.502309619676687,Q4 highest GDP
+RUS,Russian Federation,2019,37319.3203125,73.2,73.0,73.4,Europe,Europe & Central Asia,10.527266442375819,Q4 highest GDP
+RWA,Rwanda,2019,2753.53959810856,68.1,66.1,70.2,Africa,Sub-Saharan Africa,7.920642489608231,Q1 lowest GDP
+SAU,Saudi Arabia,2019,62647.7299487842,77.2,76.2,78.2,Eastern Mediterranean,"Middle East, North Africa, Afghanistan & Pakistan",11.045282725809558,Q4 highest GDP
+SDN,Sudan,2019,3625.52319335938,69.0,66.5,71.6,Eastern Mediterranean,Sub-Saharan Africa,8.195753886076906,Q1 lowest GDP
+SEN,Senegal,2019,4070.6122705955,68.3,66.3,70.4,Africa,Sub-Saharan Africa,8.311548702158175,Q1 lowest GDP
+SGP,Singapore,2019,120678.341978557,83.9,83.4,84.3,Western Pacific,East Asia & Pacific,11.70088395418754,Q4 highest GDP
+SLB,Solomon Islands,2019,2661.95770893588,65.6,64.2,66.9,Western Pacific,East Asia & Pacific,7.886817111877648,Q1 lowest GDP
+SLE,Sierra Leone,2019,2852.66269829967,60.5,58.2,63.0,Africa,Sub-Saharan Africa,7.956008117199834,Q1 lowest GDP
+SLV,El Salvador,2019,10543.9383291317,73.5,72.2,74.7,Americas,Latin America & Caribbean,9.263306407818858,Q2
+SOM,"Somalia, Fed. Rep.",2019,1491.29493918405,55.3,52.9,57.8,Eastern Mediterranean,Sub-Saharan Africa,7.307400108203031,Q1 lowest GDP
+SRB,Serbia,2019,21541.1264037184,75.9,75.2,76.5,Europe,Europe & Central Asia,9.97771924292336,Q3
+STP,Sao Tome and Principe,2019,5702.08347071236,72.7,70.8,74.5,Africa,Sub-Saharan Africa,8.648586908213657,Q1 lowest GDP
+SUR,Suriname,2019,22966.7405999124,71.7,70.8,72.5,Americas,Latin America & Caribbean,10.041802387482845,Q3
+SVK,Slovak Republic,2019,37194.2104548698,77.6,77.2,78.0,Europe,Europe & Central Asia,10.52390839521557,Q4 highest GDP
+SVN,Slovenia,2019,44577.9418583069,81.3,80.9,81.7,Europe,Europe & Central Asia,10.70499443849652,Q4 highest GDP
+SWE,Sweden,2019,61070.5243445838,82.6,82.4,82.9,Europe,Europe & Central Asia,11.019784612140429,Q4 highest GDP
+SWZ,Eswatini,2019,10099.5863118406,57.1,54.6,59.7,Africa,Sub-Saharan Africa,9.220249742766796,Q2
+SYC,Seychelles,2019,34346.0708923483,73.0,72.2,73.8,Africa,Sub-Saharan Africa,10.444242906605856,Q3
+SYR,Syrian Arab Republic,2019,4928.02885412028,72.2,71.1,73.3,Eastern Mediterranean,"Middle East, North Africa, Afghanistan & Pakistan",8.502694360334258,Q1 lowest GDP
+TCD,Chad,2019,2604.53153661789,59.5,57.1,61.9,Africa,Sub-Saharan Africa,7.865008105623319,Q1 lowest GDP
+TGO,Togo,2019,2862.62661160331,63.5,61.2,65.9,Africa,Sub-Saharan Africa,7.959494878012121,Q1 lowest GDP
+THA,Thailand,2019,21280.1504518601,78.2,77.8,78.7,South-East Asia,East Asia & Pacific,9.965530013536796,Q3
+TJK,Tajikistan,2019,3649.88375518646,72.8,71.6,74.0,Europe,Europe & Central Asia,8.202450598175261,Q1 lowest GDP
+TKM,Turkmenistan,2019,15080.9034007693,68.6,66.2,71.1,Europe,Europe & Central Asia,9.6211845469804,Q2
+TLS,Timor-Leste,2019,5103.14964292207,69.0,66.6,71.5,South-East Asia,East Asia & Pacific,8.537613205133736,Q1 lowest GDP
+TON,Tonga,2019,6859.71739851786,72.5,71.4,73.7,Western Pacific,East Asia & Pacific,8.83342152432004,Q2
+TTO,Trinidad and Tobago,2019,33748.7060849924,71.2,70.3,72.2,Americas,Latin America & Caribbean,10.4266973573433,Q3
+TUN,Tunisia,2019,13243.9024233246,76.5,76.1,77.0,Eastern Mediterranean,"Middle East, North Africa, Afghanistan & Pakistan",9.49129253102633,Q2
+TUR,Turkiye,2019,28741.0535082701,78.5,78.0,79.0,Europe,Europe & Central Asia,10.266081815477191,Q3
+TZA,Tanzania,2019,3484.63256835938,67.0,64.9,69.2,Africa,Sub-Saharan Africa,8.156117885314691,Q1 lowest GDP
+UGA,Uganda,2019,2689.41009144919,65.8,63.7,68.0,Africa,Sub-Saharan Africa,7.897077151687776,Q1 lowest GDP
+UKR,Ukraine,2019,17636.5546875,73.0,72.5,73.4,Europe,Europe & Central Asia,9.777728997984813,Q3
+URY,Uruguay,2019,30010.5628834294,76.9,76.3,77.4,Americas,Latin America & Caribbean,10.309304694787315,Q3
+USA,United States,2019,69121.4580016741,78.8,78.7,78.8,Americas,North America,11.143620497029687,Q4 highest GDP
+UZB,Uzbekistan,2019,9169.01147508351,74.6,73.8,75.4,Europe,Europe & Central Asia,9.123584759557843,Q2
+VCT,St. Vincent and the Grenadines,2019,16365.3255785124,72.7,70.5,74.9,Americas,Latin America & Caribbean,9.702920081544129,Q3
+VNM,Viet Nam,2019,11628.6139147451,74.5,72.4,76.7,Western Pacific,East Asia & Pacific,9.361224056530803,Q2
+VUT,Vanuatu,2019,3986.65620021472,67.3,66.0,68.6,Western Pacific,East Asia & Pacific,8.290708113468867,Q1 lowest GDP
+WSM,Samoa,2019,7034.42233036815,69.9,68.7,71.2,Western Pacific,East Asia & Pacific,8.85857085251218,Q2
+ZAF,South Africa,2019,14352.6698709871,65.7,64.8,66.7,Africa,Sub-Saharan Africa,9.571691257609244,Q2
+ZMB,Zambia,2019,3591.56418883108,63.2,60.9,65.5,Africa,Sub-Saharan Africa,8.186343093784794,Q1 lowest GDP
+ZWE,Zimbabwe,2019,4993.86546928208,60.0,57.6,62.5,Africa,Sub-Saharan Africa,8.515965532007124,Q1 lowest GDP

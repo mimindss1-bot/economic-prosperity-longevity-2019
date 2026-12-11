@@ -1,0 +1,218 @@
+iso3,country,wb_region,year,gdp_ppp_per_capita,gdp_record,life_expectancy,who_lower,who_upper,who_region,who_record,coverage_status,included
+ABW,Aruba,Latin America & Caribbean,2019,39754.5600722149,True,,,,,,missing_who,False
+AFG,Afghanistan,"Middle East, North Africa, Afghanistan & Pakistan",2019,2927.2451435353,True,61.8,59.2,64.5,Eastern Mediterranean,True,included,True
+AGO,Angola,Sub-Saharan Africa,2019,9712.97944927269,True,64.4,62.2,66.7,Africa,True,included,True
+ALB,Albania,Europe & Central Asia,2019,16761.1230178682,True,78.5,77.5,79.5,Europe,True,included,True
+AND,Andorra,Europe & Central Asia,2019,63215.899791913,True,,,,,,missing_who,False
+ARE,United Arab Emirates,"Middle East, North Africa, Afghanistan & Pakistan",2019,72822.9466438922,True,83.1,82.0,84.2,Eastern Mediterranean,True,included,True
+ARG,Argentina,Latin America & Caribbean,2019,26629.5529419501,True,77.0,76.7,77.2,Americas,True,included,True
+ARM,Armenia,Europe & Central Asia,2019,16215.3607965094,True,76.0,74.9,77.1,Europe,True,included,True
+ASM,American Samoa,East Asia & Pacific,2019,,True,,,,,,missing_both,False
+ATG,Antigua and Barbuda,Latin America & Caribbean,2019,29651.8641526705,True,76.5,75.1,78.0,Americas,True,included,True
+AUS,Australia,East Asia & Pacific,2019,58048.6188420831,True,82.6,82.4,82.9,Western Pacific,True,included,True
+AUT,Austria,Europe & Central Asia,2019,64609.2836396895,True,81.6,81.4,81.9,Europe,True,included,True
+AZE,Azerbaijan,Europe & Central Asia,2019,20101.491875147,True,74.8,73.8,75.8,Europe,True,included,True
+BDI,Burundi,Sub-Saharan Africa,2019,1054.72592734898,True,64.7,62.5,67.0,Africa,True,included,True
+BEL,Belgium,Europe & Central Asia,2019,60479.9769955469,True,81.6,81.3,81.9,Europe,True,included,True
+BEN,Benin,Sub-Saharan Africa,2019,3281.10470051465,True,63.8,61.6,66.2,Africa,True,included,True
+BFA,Burkina Faso,Sub-Saharan Africa,2019,2391.53626844484,True,62.9,60.7,65.2,Africa,True,included,True
+BGD,Bangladesh,South Asia,2019,6838.32611608243,True,73.4,71.3,75.6,South-East Asia,True,included,True
+BGR,Bulgaria,Europe & Central Asia,2019,29149.921509976,True,75.0,74.6,75.4,Europe,True,included,True
+BHR,Bahrain,"Middle East, North Africa, Afghanistan & Pakistan",2019,56749.9628370612,True,80.1,78.5,81.8,Eastern Mediterranean,True,included,True
+BHS,"Bahamas, The",Latin America & Caribbean,2019,33202.4902105068,True,72.0,70.6,73.3,Americas,True,included,True
+BIH,Bosnia and Herzegovina,Europe & Central Asia,2019,17029.2971980343,True,78.0,77.4,78.7,Europe,True,included,True
+BLR,Belarus,Europe & Central Asia,2019,26798.8206398076,True,74.2,73.6,74.8,Europe,True,included,True
+BLZ,Belize,Latin America & Caribbean,2019,11765.9748661176,True,72.7,71.4,73.9,Americas,True,included,True
+BMU,Bermuda,North America,2019,95523.9623126026,True,,,,,,missing_who,False
+BOL,Bolivia,Latin America & Caribbean,2019,11930.9159145918,True,73.3,72.1,74.4,Americas,True,included,True
+BRA,Brazil,Latin America & Caribbean,2019,18018.6209151518,True,75.6,75.1,76.0,Americas,True,included,True
+BRB,Barbados,Latin America & Caribbean,2019,19890.455714094,True,76.8,75.7,77.9,Americas,True,included,True
+BRN,Brunei Darussalam,East Asia & Pacific,2019,80228.1598170527,True,77.0,75.9,78.1,Western Pacific,True,included,True
+BTN,Bhutan,South Asia,2019,14555.1884045845,True,74.6,72.5,76.7,South-East Asia,True,included,True
+BWA,Botswana,Sub-Saharan Africa,2019,18106.0105471124,True,67.0,65.7,68.2,Africa,True,included,True
+CAF,Central African Republic,Sub-Saharan Africa,2019,1145.09563657752,True,42.2,39.3,45.4,Africa,True,included,True
+CAN,Canada,North America,2019,57583.8230739204,True,82.0,81.9,82.2,Americas,True,included,True
+CHE,Switzerland,Europe & Central Asia,2019,81694.630652314,True,83.4,83.2,83.7,Europe,True,included,True
+CHI,Channel Islands,Europe & Central Asia,2019,,True,,,,,,missing_both,False
+CHL,Chile,Latin America & Caribbean,2019,28227.9790507594,True,81.3,80.9,81.7,Americas,True,included,True
+CHN,China,East Asia & Pacific,2019,18820.5871645645,True,78.5,77.5,79.4,Western Pacific,True,included,True
+CIV,Cote d'Ivoire,Sub-Saharan Africa,2019,5894.92235259103,True,63.6,61.4,65.8,Africa,True,included,True
+CMR,Cameroon,Sub-Saharan Africa,2019,4882.35560028896,True,62.6,60.2,65.0,Africa,True,included,True
+COD,"Congo, Dem. Rep.",Sub-Saharan Africa,2019,1394.76461472893,True,61.5,59.2,63.9,Africa,True,included,True
+COG,"Congo, Rep.",Sub-Saharan Africa,2019,6939.36913397466,True,63.7,61.4,66.0,Africa,True,included,True
+COL,Colombia,Latin America & Caribbean,2019,17336.7716030551,True,77.9,77.5,78.3,Americas,True,included,True
+COM,Comoros,Sub-Saharan Africa,2019,3522.66866952646,True,68.5,66.6,70.5,Africa,True,included,True
+CPV,Cabo Verde,Sub-Saharan Africa,2019,9111.62993173269,True,75.6,73.7,77.5,Africa,True,included,True
+CRI,Costa Rica,Latin America & Caribbean,2019,23496.8294622995,True,80.6,80.1,81.2,Americas,True,included,True
+CUB,Cuba,Latin America & Caribbean,2019,,True,77.5,76.7,78.4,Americas,True,missing_gdp,False
+CUW,Curacao,Latin America & Caribbean,2019,28659.6559014065,True,,,,,,missing_who,False
+CYM,Cayman Islands,Latin America & Caribbean,2019,77476.8409913609,True,,,,,,missing_who,False
+CYP,Cyprus,Europe & Central Asia,2019,45454.17578125,True,82.0,80.2,83.8,Europe,True,included,True
+CZE,Czechia,Europe & Central Asia,2019,47763.6165520254,True,79.1,78.8,79.4,Europe,True,included,True
+DEU,Germany,Europe & Central Asia,2019,62949.8932511855,True,81.0,80.8,81.1,Europe,True,included,True
+DJI,Djibouti,"Middle East, North Africa, Afghanistan & Pakistan",2019,5809.30455041341,True,65.6,63.4,67.8,Eastern Mediterranean,True,included,True
+DMA,Dominica,Latin America & Caribbean,2019,17619.4335416769,True,,,,,,missing_who,False
+DNK,Denmark,Europe & Central Asia,2019,66758.6323346131,True,81.3,80.9,81.6,Europe,True,included,True
+DOM,Dominican Republic,Latin America & Caribbean,2019,21451.286441995,True,73.4,72.2,74.5,Americas,True,included,True
+DZA,Algeria,"Middle East, North Africa, Afghanistan & Pakistan",2019,15199.1989965639,True,76.5,75.8,77.3,Africa,True,included,True
+ECU,Ecuador,Latin America & Caribbean,2019,13870.4895118068,True,78.8,78.3,79.2,Americas,True,included,True
+EGY,"Egypt, Arab Rep.","Middle East, North Africa, Afghanistan & Pakistan",2019,15026.568243683,True,71.2,70.6,71.9,Eastern Mediterranean,True,included,True
+ERI,Eritrea,Sub-Saharan Africa,2019,,True,64.5,62.3,66.8,Africa,True,missing_gdp,False
+ESP,Spain,Europe & Central Asia,2019,46896.4171141424,True,83.1,83.0,83.3,Europe,True,included,True
+EST,Estonia,Europe & Central Asia,2019,42215.0343835811,True,78.9,78.3,79.4,Europe,True,included,True
+ETH,Ethiopia,Sub-Saharan Africa,2019,2437.97046047967,True,68.4,66.4,70.4,Africa,True,included,True
+FIN,Finland,Europe & Central Asia,2019,56922.4873163103,True,81.6,81.3,82.0,Europe,True,included,True
+FJI,Fiji,East Asia & Pacific,2019,13056.3310937089,True,68.3,67.4,69.3,Western Pacific,True,included,True
+FRA,France,Europe & Central Asia,2019,53448.5548849943,True,82.4,82.3,82.6,Europe,True,included,True
+FRO,Faroe Islands,Europe & Central Asia,2019,68136.6617957112,True,,,,,,missing_who,False
+FSM,"Micronesia, Fed. Sts.",East Asia & Pacific,2019,3965.05377269396,True,66.2,64.8,67.5,Western Pacific,True,included,True
+GAB,Gabon,Sub-Saharan Africa,2019,19491.4067631396,True,65.9,63.8,68.1,Africa,True,included,True
+GBR,United Kingdom,Europe & Central Asia,2019,53374.0927628482,True,81.2,81.1,81.4,Europe,True,included,True
+GEO,Georgia,Europe & Central Asia,2019,18186.8816465807,True,74.1,73.0,75.1,Europe,True,included,True
+GHA,Ghana,Sub-Saharan Africa,2019,6508.24652305901,True,66.4,64.2,68.5,Africa,True,included,True
+GIB,Gibraltar,Europe & Central Asia,2019,,True,,,,,,missing_both,False
+GIN,Guinea,Sub-Saharan Africa,2019,3557.46233883145,True,61.1,58.7,63.5,Africa,True,included,True
+GMB,"Gambia, The",Sub-Saharan Africa,2019,2750.82132179634,True,65.7,63.6,67.9,Africa,True,included,True
+GNB,Guinea-Bissau,Sub-Saharan Africa,2019,2442.25868377476,True,59.6,57.3,62.1,Africa,True,included,True
+GNQ,Equatorial Guinea,Sub-Saharan Africa,2019,18446.5916579681,True,62.4,60.0,64.8,Africa,True,included,True
+GRC,Greece,Europe & Central Asia,2019,33502.7506488997,True,81.3,80.9,81.6,Europe,True,included,True
+GRD,Grenada,Latin America & Caribbean,2019,17036.9151689715,True,74.8,72.8,77.0,Americas,True,included,True
+GRL,Greenland,Europe & Central Asia,2019,68534.9419039133,True,,,,,,missing_who,False
+GTM,Guatemala,Latin America & Caribbean,2019,11466.3764932197,True,71.4,70.4,72.4,Americas,True,included,True
+GUM,Guam,East Asia & Pacific,2019,,True,,,,,,missing_both,False
+GUY,Guyana,Latin America & Caribbean,2019,13402.4219472757,True,64.2,61.9,66.5,Americas,True,included,True
+HKG,"Hong Kong SAR, China",East Asia & Pacific,2019,65388.3366418212,True,,,,,,missing_who,False
+HND,Honduras,Latin America & Caribbean,2019,6264.01884276715,True,72.2,71.0,73.5,Americas,True,included,True
+HRV,Croatia,Europe & Central Asia,2019,35122.7966231008,True,78.3,77.8,78.7,Europe,True,included,True
+HTI,Haiti,Latin America & Caribbean,2019,3361.75328894114,True,64.0,61.6,66.4,Americas,True,included,True
+HUN,Hungary,Europe & Central Asia,2019,37662.67681014,True,76.3,76.0,76.7,Europe,True,included,True
+IDN,Indonesia,East Asia & Pacific,2019,12757.7850854842,True,72.0,69.9,74.2,Western Pacific,True,included,True
+IMN,Isle of Man,Europe & Central Asia,2019,,True,,,,,,missing_both,False
+IND,India,South Asia,2019,7702.17634811957,True,70.5,69.3,71.7,South-East Asia,True,included,True
+IRL,Ireland,Europe & Central Asia,2019,96205.7961557005,True,82.1,81.7,82.5,Europe,True,included,True
+IRN,"Iran, Islamic Rep.","Middle East, North Africa, Afghanistan & Pakistan",2019,14841.0751514998,True,77.3,76.4,78.1,Eastern Mediterranean,True,included,True
+IRQ,Iraq,"Middle East, North Africa, Afghanistan & Pakistan",2019,14910.225032382,True,73.0,71.8,74.1,Eastern Mediterranean,True,included,True
+ISL,Iceland,Europe & Central Asia,2019,65994.9860038103,True,82.3,81.6,83.0,Europe,True,included,True
+ISR,Israel,"Middle East, North Africa, Afghanistan & Pakistan",2019,44492.1226967084,True,82.7,82.3,83.1,Europe,True,included,True
+ITA,Italy,Europe & Central Asia,2019,49690.6298505274,True,83.0,82.8,83.1,Europe,True,included,True
+JAM,Jamaica,Latin America & Caribbean,2019,10816.3720391154,True,73.9,72.2,75.5,Americas,True,included,True
+JOR,Jordan,"Middle East, North Africa, Afghanistan & Pakistan",2019,10168.3588523537,True,79.1,78.5,79.8,Eastern Mediterranean,True,included,True
+JPN,Japan,East Asia & Pacific,2019,46055.3498672487,True,84.2,84.1,84.3,Western Pacific,True,included,True
+KAZ,Kazakhstan,Europe & Central Asia,2019,33298.2123695035,True,73.2,72.4,74.0,Europe,True,included,True
+KEN,Kenya,Sub-Saharan Africa,2019,5171.71264279257,True,67.0,65.0,69.0,Africa,True,included,True
+KGZ,Kyrgyz Republic,Europe & Central Asia,2019,6087.60193826927,True,73.4,72.3,74.6,Europe,True,included,True
+KHM,Cambodia,East Asia & Pacific,2019,6448.88455952805,True,70.7,68.4,73.0,Western Pacific,True,included,True
+KIR,Kiribati,East Asia & Pacific,2019,2926.59366475855,True,62.3,60.8,63.8,Western Pacific,True,included,True
+KNA,St. Kitts and Nevis,Latin America & Caribbean,2019,31512.1943105684,True,,,,,,missing_who,False
+KOR,"Korea, Rep.",East Asia & Pacific,2019,49790.8679884821,True,83.7,83.0,84.3,Western Pacific,True,included,True
+KWT,Kuwait,"Middle East, North Africa, Afghanistan & Pakistan",2019,51380.6455354631,True,83.3,82.4,84.2,Eastern Mediterranean,True,included,True
+LAO,Lao PDR,East Asia & Pacific,2019,8075.27502377003,True,68.8,66.6,71.2,Western Pacific,True,included,True
+LBN,Lebanon,"Middle East, North Africa, Afghanistan & Pakistan",2019,15659.5661040012,True,78.8,77.7,79.9,Eastern Mediterranean,True,included,True
+LBR,Liberia,Sub-Saharan Africa,2019,1575.76665001238,True,62.8,60.5,65.1,Africa,True,included,True
+LBY,Libya,"Middle East, North Africa, Afghanistan & Pakistan",2019,14337.1962987582,True,73.4,72.2,74.6,Eastern Mediterranean,True,included,True
+LCA,St. Lucia,Latin America & Caribbean,2019,22445.2080507874,True,73.6,71.6,75.7,Americas,True,included,True
+LIE,Liechtenstein,Europe & Central Asia,2019,,True,,,,,,missing_both,False
+LKA,Sri Lanka,South Asia,2019,14637.4442912676,True,77.0,76.5,77.6,South-East Asia,True,included,True
+LSO,Lesotho,Sub-Saharan Africa,2019,2773.28639887236,True,53.2,50.8,55.7,Africa,True,included,True
+LTU,Lithuania,Europe & Central Asia,2019,43078.7118585461,True,76.3,75.7,76.8,Europe,True,included,True
+LUX,Luxembourg,Europe & Central Asia,2019,132724.754668303,True,82.8,82.1,83.4,Europe,True,included,True
+LVA,Latvia,Europe & Central Asia,2019,35208.1934590859,True,75.7,75.2,76.3,Europe,True,included,True
+MAC,"Macao SAR, China",East Asia & Pacific,2019,133453.896026037,True,,,,,,missing_who,False
+MAF,St. Martin (French part),Latin America & Caribbean,2019,,True,,,,,,missing_both,False
+MAR,Morocco,"Middle East, North Africa, Afghanistan & Pakistan",2019,8768.17578125,True,74.2,72.7,75.6,Eastern Mediterranean,True,included,True
+MCO,Monaco,Europe & Central Asia,2019,,True,,,,,,missing_both,False
+MDA,Moldova,Europe & Central Asia,2019,14621.2401362286,True,70.5,69.2,71.8,Europe,True,included,True
+MDG,Madagascar,Sub-Saharan Africa,2019,1707.83153830039,True,64.3,62.0,66.6,Africa,True,included,True
+MDV,Maldives,South Asia,2019,21855.501224579,True,79.3,78.4,80.1,South-East Asia,True,included,True
+MEX,Mexico,Latin America & Caribbean,2019,21704.185952748,True,75.0,74.7,75.3,Americas,True,included,True
+MHL,Marshall Islands,East Asia & Pacific,2019,6405.89632387105,True,,,,,,missing_who,False
+MKD,North Macedonia,Europe & Central Asia,2019,21766.8842062487,True,76.3,75.8,76.8,Europe,True,included,True
+MLI,Mali,Sub-Saharan Africa,2019,2916.17167791084,True,62.5,60.1,64.8,Africa,True,included,True
+MLT,Malta,"Middle East, North Africa, Afghanistan & Pakistan",2019,53393.4231642463,True,82.2,81.5,82.9,Europe,True,included,True
+MMR,Myanmar,East Asia & Pacific,2019,6562.98898478625,True,69.1,66.7,71.5,South-East Asia,True,included,True
+MNE,Montenegro,Europe & Central Asia,2019,24585.1159529158,True,76.8,76.2,77.3,Europe,True,included,True
+MNG,Mongolia,East Asia & Pacific,2019,15790.6961126441,True,72.4,70.9,73.9,Western Pacific,True,included,True
+MNP,Northern Mariana Islands,East Asia & Pacific,2019,,True,,,,,,missing_both,False
+MOZ,Mozambique,Sub-Saharan Africa,2019,1528.88988354373,True,59.4,57.0,61.9,Africa,True,included,True
+MRT,Mauritania,Sub-Saharan Africa,2019,6162.21044455969,True,70.2,68.3,72.2,Africa,True,included,True
+MUS,Mauritius,Sub-Saharan Africa,2019,25958.4900281465,True,74.0,73.2,74.8,Africa,True,included,True
+MWI,Malawi,Sub-Saharan Africa,2019,1687.28944917892,True,63.7,61.5,66.0,Africa,True,included,True
+MYS,Malaysia,East Asia & Pacific,2019,31300.5086554849,True,74.3,73.5,75.2,Western Pacific,True,included,True
+NAM,Namibia,Sub-Saharan Africa,2019,10813.3044681944,True,64.0,62.6,65.4,Africa,True,included,True
+NCL,New Caledonia,East Asia & Pacific,2019,,True,,,,,,missing_both,False
+NER,Niger,Sub-Saharan Africa,2019,1605.19476569029,True,60.2,57.8,62.7,Africa,True,included,True
+NGA,Nigeria,Sub-Saharan Africa,2019,8361.78664836,True,62.6,60.4,64.9,Africa,True,included,True
+NIC,Nicaragua,Latin America & Caribbean,2019,6756.59334024487,True,77.1,75.9,78.2,Americas,True,included,True
+NLD,Netherlands,Europe & Central Asia,2019,67847.8818461095,True,82.3,82.1,82.6,Europe,True,included,True
+NOR,Norway,Europe & Central Asia,2019,90772.9017041865,True,82.6,82.3,83.0,Europe,True,included,True
+NPL,Nepal,South Asia,2019,4607.52454717112,True,71.1,68.9,73.3,South-East Asia,True,included,True
+NRU,Naoero,East Asia & Pacific,2019,11184.5284927206,True,,,,,,missing_who,False
+NZL,New Zealand,East Asia & Pacific,2019,47392.1933135172,True,80.1,79.7,80.5,Western Pacific,True,included,True
+OMN,Oman,"Middle East, North Africa, Afghanistan & Pakistan",2019,38292.3859682752,True,77.1,75.8,78.4,Eastern Mediterranean,True,included,True
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",2019,5295.95295138203,True,66.9,64.4,69.5,Eastern Mediterranean,True,included,True
+PAN,Panama,Latin America & Caribbean,2019,33163.7172814857,True,78.7,78.1,79.3,Americas,True,included,True
+PER,Peru,Latin America & Caribbean,2019,15461.4572585466,True,78.8,78.1,79.5,Americas,True,included,True
+PHL,Philippines,East Asia & Pacific,2019,9452.2939715981,True,70.3,69.8,70.8,Western Pacific,True,included,True
+PLW,Palau,East Asia & Pacific,2019,19685.6037989273,True,,,,,,missing_who,False
+PNG,Papua New Guinea,East Asia & Pacific,2019,4302.16255230002,True,67.0,64.5,69.6,Western Pacific,True,included,True
+POL,Poland,Europe & Central Asia,2019,38181.6230334689,True,77.7,77.5,78.0,Europe,True,included,True
+PRI,Puerto Rico (US),Latin America & Caribbean,2019,41656.3291581369,True,78.9,78.4,79.5,Americas,True,included,True
+PRK,"Korea, Dem. People's Rep.",East Asia & Pacific,2019,,True,72.5,70.3,74.8,South-East Asia,True,missing_gdp,False
+PRT,Portugal,Europe & Central Asia,2019,40188.2868799223,True,81.6,81.2,81.9,Europe,True,included,True
+PRY,Paraguay,Latin America & Caribbean,2019,15319.3889991221,True,73.5,72.8,74.1,Americas,True,included,True
+PSE,West Bank and Gaza,"Middle East, North Africa, Afghanistan & Pakistan",2019,6269.89134527985,True,77.7,77.0,78.5,Eastern Mediterranean,True,included,True
+PYF,French Polynesia,East Asia & Pacific,2019,,True,,,,,,missing_both,False
+QAT,Qatar,"Middle East, North Africa, Afghanistan & Pakistan",2019,113160.973779334,True,81.1,79.9,82.3,Eastern Mediterranean,True,included,True
+ROU,Romania,Europe & Central Asia,2019,36399.4746080793,True,75.5,75.1,75.8,Europe,True,included,True
+RUS,Russian Federation,Europe & Central Asia,2019,37319.3203125,True,73.2,73.0,73.4,Europe,True,included,True
+RWA,Rwanda,Sub-Saharan Africa,2019,2753.53959810856,True,68.1,66.1,70.2,Africa,True,included,True
+SAU,Saudi Arabia,"Middle East, North Africa, Afghanistan & Pakistan",2019,62647.7299487842,True,77.2,76.2,78.2,Eastern Mediterranean,True,included,True
+SDN,Sudan,Sub-Saharan Africa,2019,3625.52319335938,True,69.0,66.5,71.6,Eastern Mediterranean,True,included,True
+SEN,Senegal,Sub-Saharan Africa,2019,4070.6122705955,True,68.3,66.3,70.4,Africa,True,included,True
+SGP,Singapore,East Asia & Pacific,2019,120678.341978557,True,83.9,83.4,84.3,Western Pacific,True,included,True
+SLB,Solomon Islands,East Asia & Pacific,2019,2661.95770893588,True,65.6,64.2,66.9,Western Pacific,True,included,True
+SLE,Sierra Leone,Sub-Saharan Africa,2019,2852.66269829967,True,60.5,58.2,63.0,Africa,True,included,True
+SLV,El Salvador,Latin America & Caribbean,2019,10543.9383291317,True,73.5,72.2,74.7,Americas,True,included,True
+SMR,San Marino,Europe & Central Asia,2019,60171.0506033928,True,,,,,,missing_who,False
+SOM,"Somalia, Fed. Rep.",Sub-Saharan Africa,2019,1491.29493918405,True,55.3,52.9,57.8,Eastern Mediterranean,True,included,True
+SRB,Serbia,Europe & Central Asia,2019,21541.1264037184,True,75.9,75.2,76.5,Europe,True,included,True
+SSD,South Sudan,Sub-Saharan Africa,2019,,True,59.7,57.3,62.2,Africa,True,missing_gdp,False
+STP,Sao Tome and Principe,Sub-Saharan Africa,2019,5702.08347071236,True,72.7,70.8,74.5,Africa,True,included,True
+SUR,Suriname,Latin America & Caribbean,2019,22966.7405999124,True,71.7,70.8,72.5,Americas,True,included,True
+SVK,Slovak Republic,Europe & Central Asia,2019,37194.2104548698,True,77.6,77.2,78.0,Europe,True,included,True
+SVN,Slovenia,Europe & Central Asia,2019,44577.9418583069,True,81.3,80.9,81.7,Europe,True,included,True
+SWE,Sweden,Europe & Central Asia,2019,61070.5243445838,True,82.6,82.4,82.9,Europe,True,included,True
+SWZ,Eswatini,Sub-Saharan Africa,2019,10099.5863118406,True,57.1,54.6,59.7,Africa,True,included,True
+SXM,Sint Maarten (Dutch part),Latin America & Caribbean,2019,45996.7912346922,True,,,,,,missing_who,False
+SYC,Seychelles,Sub-Saharan Africa,2019,34346.0708923483,True,73.0,72.2,73.8,Africa,True,included,True
+SYR,Syrian Arab Republic,"Middle East, North Africa, Afghanistan & Pakistan",2019,4928.02885412028,True,72.2,71.1,73.3,Eastern Mediterranean,True,included,True
+TCA,Turks and Caicos Islands,Latin America & Caribbean,2019,30611.2130237381,True,,,,,,missing_who,False
+TCD,Chad,Sub-Saharan Africa,2019,2604.53153661789,True,59.5,57.1,61.9,Africa,True,included,True
+TGO,Togo,Sub-Saharan Africa,2019,2862.62661160331,True,63.5,61.2,65.9,Africa,True,included,True
+THA,Thailand,East Asia & Pacific,2019,21280.1504518601,True,78.2,77.8,78.7,South-East Asia,True,included,True
+TJK,Tajikistan,Europe & Central Asia,2019,3649.88375518646,True,72.8,71.6,74.0,Europe,True,included,True
+TKM,Turkmenistan,Europe & Central Asia,2019,15080.9034007693,True,68.6,66.2,71.1,Europe,True,included,True
+TLS,Timor-Leste,East Asia & Pacific,2019,5103.14964292207,True,69.0,66.6,71.5,South-East Asia,True,included,True
+TON,Tonga,East Asia & Pacific,2019,6859.71739851786,True,72.5,71.4,73.7,Western Pacific,True,included,True
+TTO,Trinidad and Tobago,Latin America & Caribbean,2019,33748.7060849924,True,71.2,70.3,72.2,Americas,True,included,True
+TUN,Tunisia,"Middle East, North Africa, Afghanistan & Pakistan",2019,13243.9024233246,True,76.5,76.1,77.0,Eastern Mediterranean,True,included,True
+TUR,Turkiye,Europe & Central Asia,2019,28741.0535082701,True,78.5,78.0,79.0,Europe,True,included,True
+TUV,Tuvalu,East Asia & Pacific,2019,5515.89953720794,True,,,,,,missing_who,False
+TZA,Tanzania,Sub-Saharan Africa,2019,3484.63256835938,True,67.0,64.9,69.2,Africa,True,included,True
+UGA,Uganda,Sub-Saharan Africa,2019,2689.41009144919,True,65.8,63.7,68.0,Africa,True,included,True
+UKR,Ukraine,Europe & Central Asia,2019,17636.5546875,True,73.0,72.5,73.4,Europe,True,included,True
+URY,Uruguay,Latin America & Caribbean,2019,30010.5628834294,True,76.9,76.3,77.4,Americas,True,included,True
+USA,United States,North America,2019,69121.4580016741,True,78.8,78.7,78.8,Americas,True,included,True
+UZB,Uzbekistan,Europe & Central Asia,2019,9169.01147508351,True,74.6,73.8,75.4,Europe,True,included,True
+VCT,St. Vincent and the Grenadines,Latin America & Caribbean,2019,16365.3255785124,True,72.7,70.5,74.9,Americas,True,included,True
+VEN,"Venezuela, RB",Latin America & Caribbean,2019,,True,73.0,71.9,74.2,Americas,True,missing_gdp,False
+VGB,British Virgin Islands,Latin America & Caribbean,2019,,True,,,,,,missing_both,False
+VIR,Virgin Islands (U.S.),Latin America & Caribbean,2019,45632.6364715693,True,,,,,,missing_who,False
+VNM,Viet Nam,East Asia & Pacific,2019,11628.6139147451,True,74.5,72.4,76.7,Western Pacific,True,included,True
+VUT,Vanuatu,East Asia & Pacific,2019,3986.65620021472,True,67.3,66.0,68.6,Western Pacific,True,included,True
+WSM,Samoa,East Asia & Pacific,2019,7034.42233036815,True,69.9,68.7,71.2,Western Pacific,True,included,True
+XKX,Kosovo,Europe & Central Asia,2019,11774.1178510908,True,,,,,,missing_who,False
+YEM,"Yemen, Rep.","Middle East, North Africa, Afghanistan & Pakistan",2019,,True,66.9,64.5,69.4,Eastern Mediterranean,True,missing_gdp,False
+ZAF,South Africa,Sub-Saharan Africa,2019,14352.6698709871,True,65.7,64.8,66.7,Africa,True,included,True
+ZMB,Zambia,Sub-Saharan Africa,2019,3591.56418883108,True,63.2,60.9,65.5,Africa,True,included,True
+ZWE,Zimbabwe,Sub-Saharan Africa,2019,4993.86546928208,True,60.0,57.6,62.5,Africa,True,included,True
