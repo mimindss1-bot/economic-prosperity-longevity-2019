@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+.pytest_cache/
+.mplconfig/
+.ipython/
+.jupyter_runtime/
+project_bundle.zip
+
