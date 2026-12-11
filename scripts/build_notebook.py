@@ -81,7 +81,7 @@ def build():
     import pandas as pd
     from scipy import stats
     from IPython.display import display, Markdown, Image
-    from src.data import prepare_data, verify_snapshots, read_json
+    from src.data import prepare_data, verify_snapshots, read_json, summarize_who_coverage
     from src.analysis import compute_analysis
     from src.plots import make_figures
 
@@ -155,6 +155,8 @@ def build():
     display(audit.loc[audit['coverage_status'].eq('missing_gdp'),
                       ['iso3', 'country', 'life_expectancy']])
     print('Complete country pairs:', len(countries))
+    print('Coverage among available WHO countries, by region:')
+    display(summarize_who_coverage(audit).round(2))
     """)
     md("""
     The selected WHO source has 185 countries; six lack matching GDP, leaving
@@ -166,6 +168,11 @@ def build():
     Twenty additional directory entities have GDP but no available WHO estimate;
     twelve have neither outcome. These are retained in the audit rather than
     silently counted as zero-valued countries.
+
+    Among the available WHO estimates, matching GDP coverage ranges from 90%
+    in South-East Asia to 100% in Europe and the Western Pacific. These are
+    coverage rates within the WHO snapshot, not percentages of every territory
+    in the world. High coverage does not demonstrate that missingness is random.
     """)
     code("""
     # Fixed seeds make the resampling results reproducible.
@@ -232,6 +239,15 @@ def build():
     monotonic association without requiring a straight line in raw GDP. The
     annotated countries below are illustrative named cases, not a random sample
     selected to establish a new statistical claim.
+
+    | Method | What it summarizes | Main trade-off here |
+    |---|---|---|
+    | Pearson correlation on raw GDP | Straight-line association in monetary units | High-GDP observations strongly influence the scale |
+    | Pearson correlation on log GDP | Straight-line association after a ratio-preserving transformation | A functional-form choice, not a causal model |
+    | Spearman correlation | Monotonic association between country ranks | Discards the magnitude of monetary and longevity differences |
+
+    Comparing these measures checks how much the chosen scale matters. None
+    controls confounding; none estimates an individual person's relationship.
     """)
     code("""
     display(Image(filename=str(figures['03_prosperity_and_longevity'])))
@@ -307,7 +323,7 @@ def build():
         'mean_gap_years': high.mean() - low.mean(),
         'Welch_t': welch.statistic,
         'degrees_of_freedom': welch.df,
-        'p_value': welch.pvalue,
+        'reference_p_value': f'{welch.pvalue:.3e}',
         'reference_CI_lower': interval.low,
         'reference_CI_upper': interval.high
     }]))
@@ -495,6 +511,12 @@ def build():
     the tables and figures without network access. `python scripts/validate_project.py`
     independently compares processed values against the raw source records.
     This notebook can be restarted and run from its first cell.
+
+    `results/environment.json` records the software versions used by the
+    reproduction scripts. `python scripts/validate_notebook.py` checks the saved
+    execution, seven embedded figures and a fingerprint of report sources,
+    analysis modules and the source manifest. A changed module requires a fresh
+    execution. The automated test sequence is described in `docs/validation.md`.
     """)
     code("""
     import subprocess

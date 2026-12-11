@@ -7796,7 +7796,7 @@ a.anchor-link {
 <!-- End of mermaid configuration --></head>
 <body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light">
 <main>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d911cf67">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=d07f0fe7">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7817,7 +7817,7 @@ limitations. All figures and tables are generated from the included raw files.</
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=c9781001">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=4ed65e3c">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7849,7 +7849,7 @@ threshold that yields the smallest p-value.</li>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=b9349f0e">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=dd7e0ae6">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7873,7 +7873,7 @@ threshold that yields the smallest p-value.</li>
 <span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">scipy</span><span class="w"> </span><span class="kn">import</span> <span class="n">stats</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">IPython.display</span><span class="w"> </span><span class="kn">import</span> <span class="n">display</span><span class="p">,</span> <span class="n">Markdown</span><span class="p">,</span> <span class="n">Image</span>
-<span class="kn">from</span><span class="w"> </span><span class="nn">src.data</span><span class="w"> </span><span class="kn">import</span> <span class="n">prepare_data</span><span class="p">,</span> <span class="n">verify_snapshots</span><span class="p">,</span> <span class="n">read_json</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">src.data</span><span class="w"> </span><span class="kn">import</span> <span class="n">prepare_data</span><span class="p">,</span> <span class="n">verify_snapshots</span><span class="p">,</span> <span class="n">read_json</span><span class="p">,</span> <span class="n">summarize_who_coverage</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">src.analysis</span><span class="w"> </span><span class="kn">import</span> <span class="n">compute_analysis</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">src.plots</span><span class="w"> </span><span class="kn">import</span> <span class="n">make_figures</span>
 
@@ -7898,7 +7898,7 @@ threshold that yields the smallest p-value.</li>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ea4f9d27">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ad79219a">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7939,7 +7939,7 @@ which would constitute a different data snapshot.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=081329b5">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=03749001">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8113,7 +8113,7 @@ WHO country, both-sex rows: 185
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=28c4e784">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=cfc8af1a">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8138,7 +8138,7 @@ countries all eligible for this WHO series.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=71be8cfa">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=4eeff6db">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8155,6 +8155,8 @@ countries all eligible for this WHO series.</p>
 <span class="n">display</span><span class="p">(</span><span class="n">audit</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">audit</span><span class="p">[</span><span class="s1">'coverage_status'</span><span class="p">]</span><span class="o">.</span><span class="n">eq</span><span class="p">(</span><span class="s1">'missing_gdp'</span><span class="p">),</span>
                   <span class="p">[</span><span class="s1">'iso3'</span><span class="p">,</span> <span class="s1">'country'</span><span class="p">,</span> <span class="s1">'life_expectancy'</span><span class="p">]])</span>
 <span class="nb">print</span><span class="p">(</span><span class="s1">'Complete country pairs:'</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">countries</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s1">'Coverage among available WHO countries, by region:'</span><span class="p">)</span>
+<span class="n">display</span><span class="p">(</span><span class="n">summarize_who_coverage</span><span class="p">(</span><span class="n">audit</span><span class="p">)</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">2</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -8301,13 +8303,102 @@ countries all eligible for this WHO series.</p>
 <div class="jp-OutputArea-child">
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
 <pre>Complete country pairs: 179
+Coverage among available WHO countries, by region:
 </pre>
 </div>
 </div>
+<div class="jp-OutputArea-child">
+<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
+<div>
+<style scoped="">
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>who_region</th>
+<th>who_countries</th>
+<th>included_countries</th>
+<th>median_available_life_expectancy</th>
+<th>missing_gdp_countries</th>
+<th>included_percent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>0</th>
+<td>Africa</td>
+<td>47</td>
+<td>45</td>
+<td>63.800</td>
+<td>2</td>
+<td>95.740</td>
+</tr>
+<tr>
+<th>1</th>
+<td>Americas</td>
+<td>34</td>
+<td>32</td>
+<td>74.900</td>
+<td>2</td>
+<td>94.120</td>
+</tr>
+<tr>
+<th>2</th>
+<td>Eastern Mediterranean</td>
+<td>22</td>
+<td>21</td>
+<td>75.350</td>
+<td>1</td>
+<td>95.450</td>
+</tr>
+<tr>
+<th>3</th>
+<td>Europe</td>
+<td>50</td>
+<td>50</td>
+<td>78.500</td>
+<td>0</td>
+<td>100.000</td>
+</tr>
+<tr>
+<th>4</th>
+<td>South-East Asia</td>
+<td>10</td>
+<td>9</td>
+<td>72.950</td>
+<td>1</td>
+<td>90.000</td>
+</tr>
+<tr>
+<th>5</th>
+<td>Western Pacific</td>
+<td>22</td>
+<td>22</td>
+<td>72.200</td>
+<td>0</td>
+<td>100.000</td>
+</tr>
+</tbody>
+</table>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=013bacce">
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=469189e2">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8320,10 +8411,14 @@ Complete-case results cannot automatically be generalized to them.</p>
 <p>Twenty additional directory entities have GDP but no available WHO estimate;
 twelve have neither outcome. These are retained in the audit rather than
 silently counted as zero-valued countries.</p>
+<p>Among the available WHO estimates, matching GDP coverage ranges from 90%
+in South-East Asia to 100% in Europe and the Western Pacific. These are
+coverage rates within the WHO snapshot, not percentages of every territory
+in the world. High coverage does not demonstrate that missingness is random.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=64a854ad">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=d76fa3ae">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8355,7 +8450,7 @@ silently counted as zero-valued countries.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=b6427fdb">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=bc2dea98">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8368,7 +8463,7 @@ No outcome is removed simply because it is unusual.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=72eeb757">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=12a8e060">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8540,7 +8635,7 @@ No outcome is removed simply because it is unusual.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=f0cffc6e">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=28a4749c">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8558,7 +8653,7 @@ It does not identify a causal response to increasing GDP.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=d5623824">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=438a8350">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8635,7 +8730,7 @@ It does not identify a causal response to increasing GDP.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=1d22a5f9">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ec5e9075">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8648,10 +8743,38 @@ It does not identify a causal response to increasing GDP.</p>
 monotonic association without requiring a straight line in raw GDP. The
 annotated countries below are illustrative named cases, not a random sample
 selected to establish a new statistical claim.</p>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>What it summarizes</th>
+<th>Main trade-off here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pearson correlation on raw GDP</td>
+<td>Straight-line association in monetary units</td>
+<td>High-GDP observations strongly influence the scale</td>
+</tr>
+<tr>
+<td>Pearson correlation on log GDP</td>
+<td>Straight-line association after a ratio-preserving transformation</td>
+<td>A functional-form choice, not a causal model</td>
+</tr>
+<tr>
+<td>Spearman correlation</td>
+<td>Monotonic association between country ranks</td>
+<td>Discards the magnitude of monetary and longevity differences</td>
+</tr>
+</tbody>
+</table>
+<p>Comparing these measures checks how much the chosen scale matters. None
+controls confounding; none estimates an individual person's relationship.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=069a9608">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=28f9ac4f">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8688,7 +8811,7 @@ selected to establish a new statistical claim.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=0e73b7ef">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=347c7187">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8704,7 +8827,7 @@ small p-value alone.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=a548c0c0">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=463905ba">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8772,7 +8895,7 @@ small p-value alone.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=8ea46c4d">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=cbf55afb">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8788,7 +8911,7 @@ simple log-GDP line as a complete model of national health.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=377f5a1f">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=80414f58">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8811,7 +8934,7 @@ inferential interpretation is not justified.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=72e76f03">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=8a0c1176">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8829,7 +8952,7 @@ inferential interpretation is not justified.</p>
     <span class="s1">'mean_gap_years'</span><span class="p">:</span> <span class="n">high</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span> <span class="o">-</span> <span class="n">low</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span>
     <span class="s1">'Welch_t'</span><span class="p">:</span> <span class="n">welch</span><span class="o">.</span><span class="n">statistic</span><span class="p">,</span>
     <span class="s1">'degrees_of_freedom'</span><span class="p">:</span> <span class="n">welch</span><span class="o">.</span><span class="n">df</span><span class="p">,</span>
-    <span class="s1">'p_value'</span><span class="p">:</span> <span class="n">welch</span><span class="o">.</span><span class="n">pvalue</span><span class="p">,</span>
+    <span class="s1">'reference_p_value'</span><span class="p">:</span> <span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">welch</span><span class="o">.</span><span class="n">pvalue</span><span class="si">:</span><span class="s1">.3e</span><span class="si">}</span><span class="s1">'</span><span class="p">,</span>
     <span class="s1">'reference_CI_lower'</span><span class="p">:</span> <span class="n">interval</span><span class="o">.</span><span class="n">low</span><span class="p">,</span>
     <span class="s1">'reference_CI_upper'</span><span class="p">:</span> <span class="n">interval</span><span class="o">.</span><span class="n">high</span>
 <span class="p">}]))</span>
@@ -8946,7 +9069,7 @@ inferential interpretation is not justified.</p>
 <th>mean_gap_years</th>
 <th>Welch_t</th>
 <th>degrees_of_freedom</th>
-<th>p_value</th>
+<th>reference_p_value</th>
 <th>reference_CI_lower</th>
 <th>reference_CI_upper</th>
 </tr>
@@ -8957,7 +9080,7 @@ inferential interpretation is not justified.</p>
 <td>16.571</td>
 <td>18.555</td>
 <td>64.954</td>
-<td>0.000</td>
+<td>1.173e-27</td>
 <td>14.787</td>
 <td>18.355</td>
 </tr>
@@ -8974,7 +9097,7 @@ inferential interpretation is not justified.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=d7814a60">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=0a6289b1">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9007,7 +9130,7 @@ inferential interpretation is not justified.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7e069b8f">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=8dbcae3c">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9030,7 +9153,7 @@ asymptotic Spearman p-value is therefore not used as the main reference test.</p
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=56e5cc4f">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=62ec5e0b">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9110,7 +9233,7 @@ Monte Carlo p-value resolution: 0.0001
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=3808a0ec">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=88d86418">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9128,7 +9251,7 @@ geographical dependence. It is not a causal fixed-effects identification.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c3714a14">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c5d78957">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9282,7 +9405,7 @@ geographical dependence. It is not a causal fixed-effects identification.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=3b9d771d">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=4bc5d4cd">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9300,7 +9423,7 @@ silently changes the main analysis population.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=96485258">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c32789e5">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9380,7 +9503,7 @@ silently changes the main analysis population.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=13200ba9">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=df1f8d6b">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9395,7 +9518,7 @@ response.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=92d658d6">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=12925962">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9518,7 +9641,7 @@ response.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=768454fb">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=6ed87eab">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9533,7 +9656,7 @@ why the global average is not an explanation for every country.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=81d3ac13">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=d72393b0">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9620,7 +9743,7 @@ why the global average is not an explanation for every country.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=6f1c6a05">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=1f59eb4f">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9657,7 +9780,7 @@ different validation or identification strategy.</p>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=75c77830">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a1c6df06">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9671,10 +9794,15 @@ draws, sensitivity checks, model residuals and the Bulgaria comparison.
 the tables and figures without network access. <code>python scripts/validate_project.py</code>
 independently compares processed values against the raw source records.
 This notebook can be restarted and run from its first cell.</p>
+<p><code>results/environment.json</code> records the software versions used by the
+reproduction scripts. <code>python scripts/validate_notebook.py</code> checks the saved
+execution, seven embedded figures and a fingerprint of report sources,
+analysis modules and the source manifest. A changed module requires a fresh
+execution. The automated test sequence is described in <code>docs/validation.md</code>.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=b2618be4">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=2ea6827c">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -9714,7 +9842,7 @@ Exported figure count: 7
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=f56c16c3">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=b2d01a32">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
