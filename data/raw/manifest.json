@@ -1,0 +1,27 @@
+{
+  "retrieved_on": "2026-12-11",
+  "reference_year": 2019,
+  "files": [
+    {
+      "file": "worldbank_gdp_2019.json",
+      "publisher": "World Bank",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.PP.KD?date=2019&format=json&per_page=400",
+      "sha256": "cbf6a8b8d8c535677b4d5bb4b4b317ca57b98e31e39cee23957072c114fb4347",
+      "bytes": 66239
+    },
+    {
+      "file": "who_life_expectancy_2019.json",
+      "publisher": "World Health Organization",
+      "url": "https://ghoapi.azureedge.net/api/WHOSIS_000001?%24filter=TimeDim%20eq%202019&%24format=json",
+      "sha256": "0653d8403b653333c9512048f507ff6ad7e37e62d3813f4ab5e291d9c4c153b5",
+      "bytes": 349121
+    },
+    {
+      "file": "worldbank_countries.json",
+      "publisher": "World Bank country metadata",
+      "url": "https://api.worldbank.org/v2/country/all?format=json&per_page=400",
+      "sha256": "c9acf3932785191a649cbc04c3056af4cf64a236e5c3b49d49be25ddb0440bce",
+      "bytes": 113954
+    }
+  ]
+}
