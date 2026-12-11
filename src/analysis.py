@@ -12,9 +12,27 @@ from scipy import stats
 SEED = 20261211
 
 
+def require_resamples(value, name):
+    """Reject invalid resampling counts before expensive numerical work."""
+    if isinstance(value, (bool, np.bool_)) or not isinstance(value, (int, np.integer)) or value < 1:
+        raise ValueError(f"{name} must be a positive integer")
+
+
+def paired_values(x, y):
+    """Require equally sized, finite vectors with variation in both inputs."""
+    x, y = np.asarray(x, dtype=float), np.asarray(y, dtype=float)
+    if x.ndim != 1 or y.ndim != 1 or x.shape != y.shape or len(x) < 2:
+        raise ValueError("Expected equally sized one-dimensional paired vectors")
+    if not np.isfinite(x).all() or not np.isfinite(y).all():
+        raise ValueError("Paired vectors must contain only finite values")
+    if np.ptp(x) == 0 or np.ptp(y) == 0:
+        raise ValueError("Both paired vectors must vary")
+    return x, y
+
+
 def fit_line(x, y):
     """Ordinary least squares with an intercept; no causal interpretation."""
-    x, y = np.asarray(x, dtype=float), np.asarray(y, dtype=float)
+    x, y = paired_values(x, y)
     design = np.column_stack([np.ones(len(x)), x])
     coefficients, _, rank, _ = np.linalg.lstsq(design, y, rcond=None)
     if rank != 2:
@@ -33,6 +51,8 @@ def permutation_rank_test(x, y, rng, n_resamples):
     dependence makes this an illustrative reference test, not design-based
     evidence from a randomized country sample.
     """
+    require_resamples(n_resamples, "n_resamples")
+    x, y = paired_values(x, y)
     rx = stats.rankdata(x) - (len(x) + 1) / 2
     ry = stats.rankdata(y) - (len(y) + 1) / 2
     scale = np.linalg.norm(rx) * np.linalg.norm(ry)
@@ -47,12 +67,18 @@ def permutation_rank_test(x, y, rng, n_resamples):
 def compute_analysis(countries, root: Path | None = None,
                      n_bootstrap=2000, n_permutations=9999, seed=SEED):
     """Compute reproducible estimates and return metrics, tables, and fit data."""
+    require_resamples(n_bootstrap, "n_bootstrap")
+    require_resamples(n_permutations, "n_permutations")
     data = countries.copy()
     x = data["gdp_ppp_per_capita"].to_numpy(dtype=float)
     lx = data["log_gdp"].to_numpy(dtype=float)
     y = data["life_expectancy"].to_numpy(dtype=float)
     if len(data) < 20 or not np.isfinite(np.column_stack([x, lx, y])).all():
         raise ValueError("Insufficient or nonfinite complete country data")
+    if np.any(x <= 0) or not np.allclose(lx, np.log(x)):
+        raise ValueError("GDP must be positive and log_gdp must be its natural logarithm")
+    if data["iso3"].isna().any() or data["iso3"].duplicated().any():
+        raise ValueError("Analysis requires one nonmissing row per country")
     raw_fit, log_fit = fit_line(x, y), fit_line(lx, y)
     data["fitted_life_expectancy"] = log_fit["fitted"]
     data["residual_years"] = log_fit["residuals"]
