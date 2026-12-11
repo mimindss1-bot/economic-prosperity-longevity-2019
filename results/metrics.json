@@ -1,0 +1,45 @@
+{
+  "year": 2019,
+  "countries": 179,
+  "seed": 20261211,
+  "bootstrap_resamples": 2000,
+  "permutation_resamples": 9999,
+  "spearman_rho": 0.8556147563538292,
+  "spearman_bootstrap_ci95": [
+    0.802450263450465,
+    0.8916055378744675
+  ],
+  "spearman_pairing_permutation_pvalue": 0.0001,
+  "permutation_exceedances": 0,
+  "permutation_pvalue_resolution": 0.0001,
+  "pearson_raw_gdp": 0.7042754283181506,
+  "pearson_log_gdp": 0.8423683839483924,
+  "raw_linear_r_squared": 0.49600387893271436,
+  "log_linear_r_squared": 0.7095844942758265,
+  "log_linear_intercept": 20.40725285395543,
+  "log_linear_slope": 5.495059557257788,
+  "years_per_gdp_doubling": 3.8088850391222167,
+  "doubling_bootstrap_ci95": [
+    3.4466467955833413,
+    4.2154115607006775
+  ],
+  "within_region_years_per_doubling": 3.056318941605463,
+  "quartile_low_n": 45,
+  "quartile_high_n": 45,
+  "quartile_low_mean": 64.05333333333334,
+  "quartile_high_mean": 80.62444444444444,
+  "quartile_mean_difference_years": 16.571111111111094,
+  "welch_t_statistic": 18.55475947229466,
+  "welch_df": 64.95379410062155,
+  "welch_pvalue": 1.1731487552871687e-27,
+  "welch_difference_ci95": [
+    14.787458752388394,
+    18.35476346983379
+  ],
+  "leave_one_out_rho_min": 0.8532333782694659,
+  "leave_one_out_rho_max": 0.8633996075718334,
+  "bulgaria_gdp_ppp_per_capita": 29149.921509976,
+  "bulgaria_life_expectancy": 75.0,
+  "bulgaria_fitted_life_expectancy": 76.8976053227519,
+  "bulgaria_residual_years": -1.8976053227519003
+}

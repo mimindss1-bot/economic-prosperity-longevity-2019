@@ -1,0 +1,4 @@
+check,countries,spearman_rho
+All included countries,179,0.8556147563538292
+GDP tails outside 1st/99th percentiles omitted,175,0.847885709032703
+Central African Republic omitted,178,0.8532333782694659
