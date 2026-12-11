@@ -12,9 +12,11 @@ os.environ.setdefault("MPLCONFIGDIR", str(ROOT / ".mplconfig"))
 from src.analysis import compute_analysis
 from src.data import prepare_data
 from src.plots import make_figures
+from src.provenance import save_environment
 
 
 def main():
+    save_environment(ROOT)
     countries, audit, quality = prepare_data(ROOT)
     metrics, tables, modeled = compute_analysis(countries, root=ROOT)
     figures = make_figures(modeled, audit, metrics, tables, ROOT)

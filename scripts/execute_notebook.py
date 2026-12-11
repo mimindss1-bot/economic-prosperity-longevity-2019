@@ -9,9 +9,13 @@ from nbclient import NotebookClient
 from nbconvert import HTMLExporter
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+
+from src.provenance import save_environment
 
 
 def main():
+    save_environment(ROOT)
     environment = os.environ.copy()
     for name, folder in [("MPLCONFIGDIR", ".mplconfig"),
                          ("IPYTHONDIR", ".ipython"),
