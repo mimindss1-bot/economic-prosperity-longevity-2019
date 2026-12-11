@@ -55,6 +55,10 @@ docs/                   Scope, data definitions, methods and review checklist
 
 Countries receive equal weight. WHO estimates and GDP estimates have measurement uncertainty; missing countries can create selection bias. The results describe included countries in 2019 and should not be read as individual-level relationships, current country rankings, or causal policy effects.
 
+## Reading the report
+
+Use [the reading guide](docs/reading_guide.md) for definitions, questions to work through and a numerical result to reproduce. [The validation guide](docs/validation.md) explains the automated checks and their limits.
+
 ## Git and submission
 
 See `docs/commit_plan.md` for the ten substantive components recorded in Git and `docs/review_checklist.md` for the remaining review and submission actions. The Git author reuses the identity from the previous mathematics project, as requested by the student. No GitHub publication is performed by the analysis scripts. The downloadable archive includes `project_history.bundle`, a portable copy of the local commits; extracting a ZIP alone does not create Git history. To restore the repository in a new directory, run `git clone project_history.bundle restored-project`. The deadline in the supplied course guidelines is before 16:00 on 15 December 2026.
